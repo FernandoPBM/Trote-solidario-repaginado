@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <script src="scripts.js"></script>
+        <title> Trote Solidário </title>
+    </head>
+    <body>
+        <nav class="menu"> <!-- Menu de navegação -->
+            <div class="menu-container">
+                <a href="index.html" class="menu-logo"> Trote 2026 </a> <!-- Logo do menu que redireciona para a página inicial -->
+                <ul class="lista"> <!-- Lista de links para as páginas do site -->
+                    <li> <a href="index.html"> Início </a> </li>
+                    <li> <a href="introducao.html"> Introdução </a> </li>
+                    <li> <a href="formato.html"> Formato </a> </li>
+                    <li> <a href="equipes.html"> Equipes </a> </li>
+                    <li> <a href="provas.html"> Provas e Metas </a> </li>
+                    <li> <a href="integracao.html"> Integração </a> </li>
+                    <li> <a href="cronograma.html"> Cronograma </a> </li>
+                    <li> <a href="calculadora.html"> Calculadora </a> </li>
+                </ul>
+            </div>
+        </nav>
+        </header>
+        <main class="principal"> <!-- Conteúdo principal da página -->
+            <section>
+                <h3>🪙 Simulador de Metas Batidas</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label><strong>Selecione a Cor da Equipe</strong></label>
+                        <select id="cor"> <!-- Campo de seleção para escolher a cor da equipe -->
+                            <option value="amarela">Amarela</option>
+                            <option value="cinza">Cinza</option>
+                            <option value="laranja">Laranja</option>
+                            <option value="marrom">Marrom</option>
+                            <option value="preta">Preta</option>
+                            <option value="rosa">Rosa</option>
+                            <option value="roxa">Roxa</option>
+                            <option value="verde">Verde</option>
+                            <option value="vermelha">Vermelha</option>
+                        </select>
+                    </div>
+                    <div class="form-group"> <!-- Grupo de formulário para o item Arroz -->
+                        <label><strong>Kit de Alimentação (60 Kits)</strong> - 10 pts</label> <!-- Rótulo para o campo de entrada do item Arroz, indicando a quantidade e os pontos correspondentes -->
+                        <input type="number" id="kitAlimentacao" min="0"> <!-- Campo de entrada para a quantidade de Arroz arrecadado, com um valor mínimo de 0 -->
+                    </div>
+                    <div class="form-group"> <!-- Grupo de formulário para o item Arroz -->
+                        <label><strong>Suplemento (30 Latas)</strong> - 10 pts</label> <!-- Rótulo para o campo de entrada do item Arroz, indicando a quantidade e os pontos correspondentes -->
+                        <input type="number" id="qtdeLatas" min="0"> <!-- Campo de entrada para a quantidade de Arroz arrecadado, com um valor mínimo de 0 -->
+                    </div>
+                    <div class="form-group"> <!-- Grupo de formulário para o item Arroz -->
+                        <label><strong>Leite (60 Latas)</strong> - 10 pts</label> <!-- Rótulo para o campo de entrada do item Arroz, indicando a quantidade e os pontos correspondentes -->
+                        <input type="number" id="qtdeLeite" min="0"> <!-- Campo de entrada para a quantidade de Arroz arrecadado, com um valor mínimo de 0 -->
+                    </div>
+                    <div class="form-group"> <!-- Grupo de formulário para o item Arroz -->
+                        <label><strong>Sangue Doado (30 Doações)</strong> - 10 pts</label> <!-- Rótulo para o campo de entrada do item Arroz, indicando a quantidade e os pontos correspondentes -->
+                        <input type="number" id="qtdeDoacao" min="0"> <!-- Campo de entrada para a quantidade de Arroz arrecadado, com um valor mínimo de 0 -->
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h3>🧮 Simulador de Pontos (Itens Avulsos)</h3>
+                <div class="form-grid"> <!-- Formulário para entrada de quantidades dos itens arrecadados -->
+                    <div class="form-group"> <!-- Grupo de formulário para o item Arroz -->
+                        <label><strong>Arroz (5kg)</strong> - 10 pts</label> <!-- Rótulo para o campo de entrada do item Arroz, indicando a quantidade e os pontos correspondentes -->
+                        <input type="number" id="qtdeArroz" min="0"> <!-- Campo de entrada para a quantidade de Arroz arrecadado, com um valor mínimo de 0 -->
+                    </div>
+                    <div class="form-group">
+                        <label><strong>Feijão Carioca (2kg)</strong> - 8 pts</label>
+                        <input type="number" id="qtdeFeijao" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label><strong>Óleo de Soja (900ml/1L)</strong> - 4 pts</label>
+                        <input type="number" id="qtdeOleo" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label><strong>Macarrão (500g)</strong> - 2 pts</label>
+                        <input type="number" id="qtdeMacarrao" min="0">
+                    </div>
+                </div>
+            </section>
+            <section>
+                <button onclick="calcular()">Calcular Total da Equipe</button> <!-- Botão para acionar a função de cálculo dos pontos com base nas quantidades inseridas -->
+                <div id="resultado" class="resultado-box"> <!-- Caixa para exibir o resultado do cálculo dos pontos -->
+                    <h3>Pontução total: 0 pts</h3>
+                </div>
+            </section>
+        </main>
+        <footer class="rodape">
+            <p> Coordenação Trote Solidário 2026: trotesolidario@facef.br</p>
+            <p> Uni-FACEF - Centro Universitário Municipal de Franca </p>
+        </footer>
+    </body>
+</html>
